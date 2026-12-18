@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #527b8b;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    width: 592px;
+    margin: 10px auto;
+    background-color: #fdfdfd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.heading {
+    background-color: #e9eef1;
+    text-align: center;
+    padding: 16px;
+    border-bottom: 1px solid #ccc;
+}
+
+.heading h1 {
+    color: #666;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.form-content {
+    padding: 28px 36px 30px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.half {
+    width: 48%;
+}
+
+.full {
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    color: #20b49c;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    height: 32px;
+    padding: 6px 9px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: white;
+}
+
+input::placeholder {
+    color: #ccc;
+}
+
+.options {
+    font-size: 14px;
+    color: #555;
+    white-space: nowrap;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 3px 2px 3px 0;
+    vertical-align: middle;
+}
+
+.income-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+input[type="range"] {
+    width: 80%;
+}
+
+.income {
+    background-color: #20b49c;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input[type="file"] {
+    font-size: 14px;
+    width: 100%;
+}
+
+textarea {
+    width: 100%;
+    height: 79px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    resize: none;
+}
+
+.footer {
+    background-color: #e9eef1;
+    border-top: 1px solid #ccc;
+    padding: 10px 36px;
+    text-align: right;
+}
+
+button {
+    background-color: #20b49c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:disabled,
+select:disabled,
+textarea:disabled,
+button:disabled {
+    opacity: 1;
+    cursor: default;
+}
